@@ -3,3 +3,5 @@ Welcome to the BungeecordPartyAndFriends wiki! Here you can find help for the pl
 Where to start?
 
 You should probably start with the setup page.
+
+Notice that I just started with this wiki and that it is incomplete.
