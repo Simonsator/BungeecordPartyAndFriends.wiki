@@ -12,7 +12,7 @@ Error:
 
 Where this error can be found:
 
-This error can be found when the server is starting.
+This error can be found when the server is starting and it is the first line of the error.
 
 Cause of the error / How to fix it:
 * Password/Username is wrong. Please correct it.
