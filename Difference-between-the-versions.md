@@ -6,4 +6,5 @@
 | Hide Feature          |                  No |                             Yes |                         Yes |
 | Supports Clans        |                  No |                             Yes |                  Is planned |
 | Supports TS-Extension |                  No |                             Yes |                  Is planned |
+| RedisBungee Supported |                  No |                             Yes |                          No |
 | Price                 |                Free |                           9.99€ |                       6.99€ |
