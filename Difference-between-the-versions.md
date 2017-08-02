@@ -1,5 +1,5 @@
 # Difference between the versions
-|                       | Free For Bungeecord | Extended Edition for Bungeecord | Extended Edition for Spigot |
+|                       | [Free For Bungeecord](https://www.spigotmc.org/resources/party-and-friends-for-bungeecord.9531/) | [Extended Edition for Bungeecord](https://www.spigotmc.org/resources/party-and-friends-extended-edition-for-bungeecord-supports-1-7-1-12.10123/) | [Extended Edition for Spigot](https://www.spigotmc.org/resources/party-and-friends-extended-for-spigot-supports-1-7-1-12.11633/) |
 | --------------------- |:-------------------:| :------------------------------:| ---------------------------:|
 | Supported Platforms   | BungeeCord          | BungeeCord                      |                       Spigot|
 | GUI Included          |                  No |                             Yes |                         Yes |
