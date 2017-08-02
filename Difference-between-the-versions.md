@@ -1,5 +1,6 @@
 # Difference between the versions
 |                       | Free For Bungeecord | Extended Edition for Bungeecord | Extended Edition for Spigot |
+| --------------------- |:-------------------:| :------------------------------:| ---------------------------:|
 | Supported Platforms   | BungeeCord          | BungeeCord                      |                       Spigot|
 | GUI Included          |                  No |                             Yes |                         Yes |
 | Hide Feature          |                  No |                             Yes |                         Yes |
