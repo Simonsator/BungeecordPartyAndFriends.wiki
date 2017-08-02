@@ -8,7 +8,7 @@ Here are some of the common error.
 ### Access denied:
 Error:
 
-`java.sql.SQLException: Access denied for user 'rooft'@'localhost' (using password: YES)`
+`java.sql.SQLException: Access denied for user 'user'@'host' (using password: YES)`
 
 Where this error can be found:
 
