@@ -3,6 +3,22 @@ Add this line into your plugin.yml:
 <code>
 depends: [PartyAndFriends]
 </code>
+=== Maven ===
+<code>
+	<repositories>
+		<repository>
+			<id>simonsators Repo</id>
+			<url>http://simonsator.de/repo</url>
+		</repository>
+	</repositories>
+	<dependencies>
+		<dependency>
+			<groupId>de.simonsator</groupId>
+			<artifactId>BungeecordPartyAndFriends</artifactId>
+			<version>1.0.62</version>
+		</dependency>
+	</dependencies>
+</code>
 === Add SubCommands ===
 ==== Add a friend subcommand ====
 For friend subcommands there is the abstract class [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/abstractcommands/FriendSubCommand.html FriendSubCommand]. You can find it inside the package de.simonsator.partyandfriends.api.friends.abstractcommands. Your own command needs to extend this class. The [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/abstractcommands/FriendSubCommand.html JavaDoc] explains how to use the class. You need to register the generated object by <code>Main.getInstance().getFriendsCommand().addCommand(pCommand: FriendSubCommand)</code>
