@@ -28,26 +28,31 @@ For party subcommands there is the abstract class [http://simonsator.de/JavaDoc/
 With the server connector API, you can let support your multiple lobby system Party and Friends. This works on all BungeeCord versions in the same way. How to use it you can see best at this example:
 
 <code>
-package de.simonsator.partyandfriends.multilobbyserverconnector;
+package de.simonsator.partyandfriends.multilobbyserverconnector;<br><br>
 
 import de.simonsator.partyandfriends.api.friends.ServerConnector;<br>
 import de.simonsator.partyandfriends.friends.subcommands.Jump;<br>
 import net.md_5.bungee.api.config.ServerInfo;<br>
 import net.md_5.bungee.api.connection.ProxiedPlayer;<br>
 import net.md_5.bungee.api.plugin.Plugin;
-
-public class MultiLobbyConnectorMain extends Plugin implements ServerConnector {
+<br>
+public class MultiLobbyConnectorMain extends Plugin implements ServerConnector {<br>
+    @Override<br>
+    public void onEnable() {<br>
+        <br>/*
+    <br>     * The class jump is the class of /friend jump
+     <br>    */
+     <br>   Jump.setServerConnector(this);
+  <br>  }
+<br>
     @Override
-    public void onEnable() {
-        //The class jump is the class of /friend jump
-        Jump.setServerConnector(this);
-    }
+   <br> public void connect(ProxiedPlayer pPlayer, ServerInfo pServer) {
 
-    @Override
-    public void connect(ProxiedPlayer pPlayer, ServerInfo pServer) {
-        //here you should connect the player to the server for example:
-        pPlayer.connect(pServer);
-    }
+    <br>    /*
+<br>         * here you should connect the player to the server for example:
+      <br>   */
+  <br>      pPlayer.connect(pServer);
+  <br>  }<br>
 }
 </code>
 
