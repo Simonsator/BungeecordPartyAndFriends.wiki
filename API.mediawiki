@@ -4,7 +4,7 @@ Add this line into your plugin.yml:
 depends: [PartyAndFriends]
 </code>
 === Maven ===
-<code>
+```
 	<repositories>
 		<repository>
 			<id>simonsators Repo</id>
@@ -18,7 +18,7 @@ depends: [PartyAndFriends]
 			<version>1.0.62</version>
 		</dependency>
 	</dependencies>
-</code>
+```
 === Add SubCommands ===
 ==== Add a friend subcommand ====
 For friend subcommands there is the abstract class [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/abstractcommands/FriendSubCommand.html FriendSubCommand]. You can find it inside the package de.simonsator.partyandfriends.api.friends.abstractcommands. Your own command needs to extend this class. The [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/abstractcommands/FriendSubCommand.html JavaDoc] explains how to use the class. You need to register the generated object by <code>Main.getInstance().getFriendsCommand().addCommand(pCommand: FriendSubCommand)</code>
@@ -27,7 +27,7 @@ For party subcommands there is the abstract class [http://simonsator.de/JavaDoc/
 === Using the ServerConnector API ===
 With the server connector API, you can let support your multiple lobby system Party and Friends. This works on all BungeeCord versions in the same way. How to use it you can see best at this example:
 
-<code>
+```
 package de.simonsator.partyandfriends.multilobbyserverconnector;
 
 import de.simonsator.partyandfriends.api.friends.ServerConnector;
@@ -54,7 +54,7 @@ public class MultiLobbyConnectorMain extends Plugin implements ServerConnector {
         pPlayer.connect(pServer);
     }
 }
-</code>
+```
 
 ==== JavaDoc ====
 You should view the following JavaDocs: [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/ServerConnector.html ServerConnector Interface], [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/friends/subcommands/Jump.html Jump class]
