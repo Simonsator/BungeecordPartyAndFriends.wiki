@@ -21,7 +21,7 @@ depends: [PartyAndFriends]
 ```
 === Retrieving Data ===
 ==== Retrieving Friends Data ====
-Party and Friends uses PAFPlayer objects to simulate a player. A [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayer.html PAFPlayer] can either be online or offline. If a PAFPlayer is online the object can be casted to an [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/OnlinePAFPlayer.html OnlinePAFPlayer]. To retrieve a PAFPlayer use the <code>[https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayerManager.html#getPlayer-net.md_5.bungee.api.connection.ProxiedPlayer- PAFPlayerManager.getInstance().getPlayer()]</code> methods.
+Party and Friends uses PAFPlayer objects to simulate a player. A [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayer.html PAFPlayer] can either be online or offline. If a PAFPlayer is online the object can be casted to an [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/OnlinePAFPlayer.html OnlinePAFPlayer]. To retrieve a PAFPlayer use the [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayerManager.html#getPlayer-net.md_5.bungee.api.connection.ProxiedPlayer- PAFPlayerManager.getInstance().getPlayer()] methods.
 ==== Retrieving Party Data ====
 To retrive data of a party
 === Add SubCommands ===
