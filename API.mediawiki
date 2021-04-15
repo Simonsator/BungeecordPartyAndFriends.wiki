@@ -8,7 +8,7 @@ depends: [PartyAndFriends]
 	<repositories>
 		<repository>
 			<id>simonsators Repo</id>
-			<url>https://simonsator.de/repo</url>
+			<url>http://simonsator.de/repo</url>
 		</repository>
 	</repositories>
 	<dependencies>
