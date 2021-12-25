@@ -32,7 +32,7 @@ For party subcommands there is the abstract class [http://simonsator.de/JavaDoc/
 === Using the ServerConnector API ===
 With the server connector API, you can let support your multiple lobby system Party and Friends. This works on all BungeeCord versions in the same way. How to use it you can see best at this example:
 
-`` `java 
+``` 
 package de.simonsator.partyandfriends;
 
 import de.simonsator.partyandfriends.api.friends.ServerConnector;
@@ -54,7 +54,7 @@ public class MyServerConnector extends Plugin implements ServerConnector {
 		pPlayer.connect(pServer);
 	}
 }
-`` `
+```
 
 ==== JavaDoc ====
 You should view the following JavaDocs: [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/ServerConnector.html ServerConnector Interface], [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/friends/subcommands/Jump.html Jump class]
