@@ -8,14 +8,14 @@ depends: [PartyAndFriends]
 	<repositories>
 		<repository>
 			<id>simonsators Repo</id>
-			<url>http://simonsator.de/repo</url>
+			<url>https://simonsator.de/repo</url>
 		</repository>
 	</repositories>
 	<dependencies>
 		<dependency>
 			<groupId>de.simonsator</groupId>
 			<artifactId>BungeecordPartyAndFriends</artifactId>
-			<version>1.0.79</version>
+			<version>1.0.85</version>
 		</dependency>
 	</dependencies>
 ```
@@ -33,31 +33,26 @@ For party subcommands there is the abstract class [http://simonsator.de/JavaDoc/
 With the server connector API, you can let support your multiple lobby system Party and Friends. This works on all BungeeCord versions in the same way. How to use it you can see best at this example:
 
 ```
-package de.simonsator.partyandfriends.multilobbyserverconnector;
+package de.simonsator.partyandfriends;
 
 import de.simonsator.partyandfriends.api.friends.ServerConnector;
-import de.simonsator.partyandfriends.friends.subcommands.Jump;
+import de.simonsator.partyandfriends.api.pafplayers.PAFPlayerClass;
 import net.md_5.bungee.api.config.ServerInfo;
 import net.md_5.bungee.api.connection.ProxiedPlayer;
 import net.md_5.bungee.api.plugin.Plugin;
 
-public class MultiLobbyConnectorMain extends Plugin implements ServerConnector {
-    @Override
-    public void onEnable() {
-        /*
-         * The class jump is the class of /friend jump
-         */
-        Jump.setServerConnector(this);
-    }
+public class MyServerConnector extends Plugin implements ServerConnector {
+	@Override
+	public void onEnable() {
+		// This sets the ServeConnector to this one during boot
+		PAFPlayerClass.setServerConnector(this);
+	}
 
-    @Override
-    public void connect(ProxiedPlayer pPlayer, ServerInfo pServer) {
-
-        /*
-         * here you should connect the player to the server for example:
-         */
-        pPlayer.connect(pServer);
-    }
+	@Override
+	public void connect(ProxiedPlayer pPlayer, ServerInfo pServer) {
+		// Here you need to enter your code which lets the player connect to the desired server
+		pPlayer.connect(pServer);
+	}
 }
 ```
 
