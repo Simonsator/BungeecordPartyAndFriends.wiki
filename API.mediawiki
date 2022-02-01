@@ -16,6 +16,7 @@ depends: [PartyAndFriends]
 			<groupId>de.simonsator</groupId>
 			<artifactId>BungeecordPartyAndFriends</artifactId>
 			<version>1.0.86</version>
+			<scope>provided</scope>
 		</dependency>
 	</dependencies>
 ```
