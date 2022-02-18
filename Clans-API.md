@@ -27,3 +27,5 @@ public class Example {
 	}
 }
 ```
+## JavaDoc
+The JavaDoc for clans can beh found [here](https://simonsator.de/JavaDoc/ClansAPI/index.html)
