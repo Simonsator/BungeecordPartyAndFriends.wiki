@@ -1,4 +1,4 @@
-|                       | [Free For Bungeecord](https://www.spigotmc.org/resources/party-and-friends-for-bungeecord.9531/) | [Extended Edition for Bungeecord](https://www.spigotmc.org/resources/party-and-friends-extended-edition-for-bungeecord-supports-1-7-1-12.10123/) | [Extended Edition for Spigot](https://www.spigotmc.org/resources/party-and-friends-extended-for-spigot-supports-1-7-1-12.11633/) |
+|                       | [Free For Bungeecord](https://www.spigotmc.org/resources/party-and-friends-for-bungeecord.9531/) | [Extended Edition for Bungeecord/Velocity](https://www.spigotmc.org/resources/party-and-friends-extended-edition-for-bungeecord-supports-1-7-1-12.10123/) | [Extended Edition for Spigot](https://www.spigotmc.org/resources/party-and-friends-extended-for-spigot-supports-1-7-1-12.11633/) |
 | --------------------- |:-------------------:| :------------------------------:| :--------------------------:|
 | Supported Platforms   | Bungeecord          | Bungeecord/Velocity             |                      Spigot |
 | GUI Included          |                  No |                             Yes |                         Yes |
