@@ -60,7 +60,7 @@ public class MyServerConnector extends Plugin implements ServerConnector {
 ==== JavaDoc ====
 You should view the following JavaDocs: [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/ServerConnector.html ServerConnector Interface], [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/friends/subcommands/Jump.html Jump class]
 ==== Velocity ====
-The Velocity version uses the same api. The only two diffrences are that all classes have been moved from ```de.simonsator.partyandfriends``` to ```de.simonsator.partyandfriends.velocity``` and instead of the Bungeecord classes like ProxiedPlayer the Velocity equivalent classes like Player are used. The maven dependency is:
+The Velocity version uses the same api. The only two diffrences are that all classes have been moved from <code>de.simonsator.partyandfriends</code> to <code>de.simonsator.partyandfriends.velocity</code> and instead of the Bungeecord classes like <code>ProxiedPlayer</code> the Velocity equivalent classes like <code>Player</code> are used. The maven dependency is:
 ```
 	<repositories>
 		<repository>
