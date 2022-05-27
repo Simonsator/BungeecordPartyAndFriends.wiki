@@ -2,7 +2,7 @@ Here are some of the common error.
 
 ***
 
-# BungeeCord part/Non-Extended version:
+# BungeeCord/Velocity part/Non-Extended version:
 ## MySQL Errors:
 
 ### Access denied:
