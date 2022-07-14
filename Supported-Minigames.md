@@ -1,0 +1,4 @@
+## Which minigames are supported?
+In general all minigames are supported, which either offer a bungee/proxy mode in their config (no additional setup in Party and Friends required), or which can be started using a command (the command has to be entered into the config.yml under "Party.MiniGameStartingCommands.Commands").
+## Is Bedwars1058 supported?
+This depends on how you setup Bedwars1058. Their are multiple different proxy modes Modern Bungee, which is totally broken, but can be fixed by using the party and friends integration which requires https://www.spigotmc.org/resources/spigot-friend-api-for-party-and-friends-for-bungeecord.12597/ (requires redis and therefor the extended version), legacy bungee (this will work out of the box), and multi arena, which works using Party and friends config option "MiniGameStartingCommands".
