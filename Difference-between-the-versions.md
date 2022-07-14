@@ -5,5 +5,5 @@
 | Hide Feature          |                  No |                  No |                             Yes |                         Yes |
 | [Supports Clans](https://www.spigotmc.org/resources/clans-for-party-and-friends-extended-for-bungeecord.13890/)        |                  No |                  No |                             Yes |                  Yes |
 | [Supports TS-Extension](https://www.spigotmc.org/resources/teamspeak-extension-for-party-and-friends-extended-edition.41214/) |                  No |                  No |                             Yes (Bungeecord only) |                  Yes |
-| [Supports RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) |                  No |                  No |                             Yes (Bungeecord only) |                          No |
+| [Supports RedisBungee](https://www.spigotmc.org/resources/redisbungee.87700/) |                  No |                  No |                             Yes |                          No |
 | Price                 |                Free |                Free |                           9.99€ |                       6.99€ |
