@@ -5,4 +5,4 @@ This depends on how you setup Bedwars1058. Their are multiple different proxy mo
 * Modern Bungee, which is totally broken, but can be fixed by using the party and friends integration which requires the [Party API for Spigot](https://www.spigotmc.org/resources/spigot-friend-api-for-party-and-friends-for-bungeecord.12597/) (requires 
 Redis (for further information refer to the installation section of the [Party API](https://www.spigotmc.org/resources/spigot-friend-api-for-party-and-friends-for-bungeecord.12597/)) and therefor the [Extended Edition of Party and Friends](https://www.spigotmc.org/resources/party-and-friends-extended-edition-for-bungeecord-velocity-supports-1-7-1-19.10123/))
 * Legacy Bungee (this will work out of the box)
-* Multi arena, which works using Party and friends config option "MiniGameStartingCommands".
+* Multi arena, which works using Party and Friends config option "MiniGameStartingCommands".
