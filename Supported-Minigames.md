@@ -1,3 +1,4 @@
+# This wiki entry is only for the Bungeecord/Velocity version. For the Spigot version please refer to the "How To Set-Up​" section from the [plugin page](https://www.spigotmc.org/resources/party-and-friends-extended-for-spigot-supports-1-7-1-19.11633/)
 ## Which minigames are supported?
 In general all minigames are supported, which either offer a bungee/proxy mode in their config (no additional setup in Party and Friends required), or which can be started using a command (the command has to be entered into the config.yml under "Party.MiniGameStartingCommands.Commands").
 ## Is Bedwars1058 supported?
