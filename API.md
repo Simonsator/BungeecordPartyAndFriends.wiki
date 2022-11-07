@@ -1,5 +1,5 @@
 Depending on if your plugin runs on the Proxy or on the Spigot server, you may need to use a different API:
-* [API For "Party And Friends For Bungeecord/Velocity" plugins running on the Bungeecord/Velocity server](https://github.com/Simonsator/BungeecordPartyAndFriends/wiki/API-for-Plugins-Running-on-Bungeecord-or-Velocity)
-* [Party API For "Party And Friends For Bungeecord/Velocity" plugins running on the Spigot server](https://github.com/Simonsator/Party-API-For-Spigot)
-* [Friends API For "Party And Friends For Bungeecord/Velocity" plugins running on the Spigot server](https://github.com/Simonsator/Party-and-Friends-Spigot-MySQL-API)
-* [API For "Party And Friends Extended For Spigot" plugins running on the Spigot server](https://github.com/Simonsator/Development-Party-And-Friends-For-Spigot)
+* [API for "Party And Friends For Bungeecord/Velocity" plugins running on the Bungeecord/Velocity server](https://github.com/Simonsator/BungeecordPartyAndFriends/wiki/API-for-Plugins-Running-on-Bungeecord-or-Velocity)
+* [Party API for "Party And Friends For Bungeecord/Velocity" plugins running on the Spigot server](https://github.com/Simonsator/Party-API-For-Spigot)
+* [Friends API for "Party And Friends For Bungeecord/Velocity" plugins running on the Spigot server](https://github.com/Simonsator/Party-and-Friends-Spigot-MySQL-API)
+* [API for "Party And Friends Extended For Spigot" plugins running on the Spigot server](https://github.com/Simonsator/Development-Party-And-Friends-For-Spigot)
