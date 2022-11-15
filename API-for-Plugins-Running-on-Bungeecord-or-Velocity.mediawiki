@@ -1,10 +1,10 @@
-=== Add Party and Friends For BungeeCord as a dependency for your plugin ===
+=== Add Party and Friends For Bungeecord as a dependency for your plugin ===
 Add this line into your plugin.yml:
 <code>
 depends: [PartyAndFriends]
 </code>
 === Maven ===
-```
+```xml
 	<repositories>
 		<repository>
 			<id>simonsators Repo</id>
@@ -15,23 +15,23 @@ depends: [PartyAndFriends]
 		<dependency>
 			<groupId>de.simonsator</groupId>
 			<artifactId>BungeecordPartyAndFriends</artifactId>
-			<version>1.0.86</version>
+			<version>1.0.89</version>
 			<scope>provided</scope>
 		</dependency>
 	</dependencies>
 ```
 === Retrieving Data ===
 ==== Retrieving Friends Data ====
-Party and Friends uses PAFPlayer objects to simulate a player. A [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayer.html PAFPlayer] can either be online or offline. If a PAFPlayer is online the object can be casted to an [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/OnlinePAFPlayer.html OnlinePAFPlayer]. To retrieve a PAFPlayer use the [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayerManager.html#getPlayer-net.md_5.bungee.api.connection.ProxiedPlayer- PAFPlayerManager.getInstance().getPlayer()] methods.
+Party and Friends uses PAFPlayer objects to simulate a player. A [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayer.html PAFPlayer] can either be online or offline. If a PAFPlayer is online, the object can be cast to an [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/OnlinePAFPlayer.html OnlinePAFPlayer]. To retrieve a PAFPlayer use the [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/pafplayers/PAFPlayerManager.html#getPlayer-net.md_5.bungee.api.connection.ProxiedPlayer- PAFPlayerManager.getInstance().getPlayer()] methods.
 ==== Retrieving Party Data ====
-To retrive data of a party use the methods of the class [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/PartyManager.html PartyManager]. Using <code>PartyManager.getInstance().getParty(pPlayer: OnlinePAFPlayer)</code> you may retrieve an [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/PlayerParty.html PlayerParty] object, which has methods to access all kinds of data of the party.
-=== Adding SubCommands ===
+To retrieve data of a party, use the methods of the class [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/PartyManager.html PartyManager]. Using <code>PartyManager.getInstance().getParty(pPlayer: OnlinePAFPlayer)</code> you may retrieve an [https://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/PlayerParty.html PlayerParty] object, which has methods to access all kinds of data of the party.
+=== Adding Subcommands ===
 ==== Adding a friend subcommand ====
 For friend subcommands there is the abstract class [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/abstractcommands/FriendSubCommand.html FriendSubCommand]. You can find it inside the package de.simonsator.partyandfriends.api.friends.abstractcommands. Your own command needs to extend this class. The [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/abstractcommands/FriendSubCommand.html JavaDoc] explains how to use the class. You need to register the generated object by <code>Friends.getInstance().addCommand(pCommand: FriendSubCommand)</code>
 ==== Adding a Party subcommand ====
-For party subcommands there is the abstract class [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/abstractcommands/PartySubCommand.html PartySubCommand]. You can find it inside the package de.simonsator.partyandfriends.api.party.abstractcommands. Your own command needs to extend this class. The [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/abstractcommands/PartySubCommand.html JavaDoc] explains how to use the class. You need to register the generated object by <code>PartyCommand.getInstance().addCommand(pCommand: PartySubCommand)</code>
+For party subcommands there is the abstract class [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/abstractcommands/PartySubCommand.html PartySubCommand]. You can find it inside the package de.simonsator.partyandfriends.api.party.abstractcommands. Your own command needs to extend this class. The [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/party/abstractcommands/PartySubCommand.html Javadoc] explains how to use the class. You need to register the generated object by <code>PartyCommand.getInstance().addCommand(pCommand: PartySubCommand)</code>
 === Using the ServerConnector API ===
-With the server connector API, you can let support your multiple lobby system Party and Friends. This works on all BungeeCord versions in the same way. How to use it you can see best at this example:
+With the server connector API, you can let support your multiple lobby system Party and Friends. This works on all Bungeecord versions in the same way. How to use it, you can see best at this example:
 
 ``` 
 package de.simonsator.partyandfriends;
@@ -57,11 +57,11 @@ public class MyServerConnector extends Plugin implements ServerConnector {
 }
 ```
 
-==== JavaDoc ====
-You should view the following JavaDocs: [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/ServerConnector.html ServerConnector Interface], [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/friends/subcommands/Jump.html Jump class]
+==== Javadoc ====
+You should view the following Javadocs: [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/api/friends/ServerConnector.html ServerConnector Interface], [http://simonsator.de/JavaDoc/Party-and-Friends-MySQL-API/de/simonsator/partyandfriends/friends/subcommands/Jump.html Jump class]
 ==== Velocity ====
-The Velocity version uses the same api. The only two diffrences are that all classes have been moved from <code>de.simonsator.partyandfriends</code> to <code>de.simonsator.partyandfriends.velocity</code> and instead of the Bungeecord classes like <code>ProxiedPlayer</code> the Velocity equivalent classes like <code>Player</code> are used. The maven dependency is:
-```
+The Velocity version uses the same API. The only two differences are that all classes have been moved from <code>de.simonsator.partyandfriends</code> to <code>de.simonsator.partyandfriends.velocity</code> and instead of the Bungeecord classes like <code>ProxiedPlayer</code> the Velocity equivalent classes like <code>Player</code> are used. The maven dependency is:
+```xml
 	<repositories>
 		<repository>
 			<id>simonsators Repo</id>
