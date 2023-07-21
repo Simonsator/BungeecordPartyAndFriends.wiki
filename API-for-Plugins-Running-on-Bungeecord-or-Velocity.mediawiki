@@ -72,7 +72,7 @@ The Velocity version uses the same API. The only two differences are that all cl
 		<dependency>
 			<groupId>de.simonsator</groupId>
 			<artifactId>VelocityPoweredPartyAndFriends</artifactId>
-			<version>1.0.86</version>
+			<version>1.0.91</version>
 			<scope>provided</scope>
 		</dependency>
 	</dependencies>
